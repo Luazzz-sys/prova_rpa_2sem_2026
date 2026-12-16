@@ -1,0 +1,16 @@
+arquivo,status,motivo,numero,fornecedor,documento,emissao,vencimento,valor,moeda,email,categoria
+fatura_digitalizada_corrompida.pdf,ERRO,Erro ao ler PDF: Stream has ended unexpectedly,,,,,,,,,
+nf-2026-0101.pdf,OK,,NF-2026-0101,Alfa Tecnologia Ltda,11222333000181,2026-11-03,2026-12-03,1500.0,BRL,faturamento@alfatec.com.br,Tecnologia
+nf-2026-0102.pdf,OK,,NF-2026-0102,Brilho Servicos de Limpeza ME,22333444000181,2026-11-04,2026-12-04,2380.75,BRL,contas@brilholimpeza.com.br,Limpeza
+nf-2026-0103.pdf,OK,,NF-2026-0103,Caminho Certo Logistica SA,33444555000181,2026-11-05,2026-12-05,18450.0,BRL,financeiro@caminhocerto.com.br,Logistica
+nf-2026-0104.pdf,OK,,NF-2026-0104,Delta Papelaria e Escritorio Ltda,44555666000181,2026-11-06,2026-12-06,389.9,BRL,cobranca@deltapapel.com.br,Escritorio
+nf-2026-0105.pdf,OK,,NF-2026-0105,Eco Marketing Digital Ltda,55666777000181,2026-11-07,2026-12-07,7200.0,BRL,nf@ecomkt.com.br,Marketing
+nf-2026-0106.pdf,OK,,NF-2026-0106,Fibra Redes e Telecom Ltda,66777888000181,2026-11-08,2026-12-08,1199.0,BRL,faturas@fibraredes.com.br,Tecnologia
+nf-2026-0107.pdf,OK,,NF-2026-0107,Giro Transportes Ltda,77888999000181,2026-11-09,2026-12-09,4321.09,BRL,adm@girotransportes.com.br,Logistica
+nf-2026-0108.pdf,OK,,NF-2026-0108,Horizonte Midia Ltda,88999000000198,2026-11-10,2026-12-10,9999.99,BRL,financeiro@horizontemidia.com.br,Marketing
+nf-2026-0109.pdf,OK,,NF-2026-0109,CloudNorth Inc.,512345678,2026-11-11,2026-12-11,1200.0,USD,billing@cloudnorth.io,Tecnologia
+nf-2026-0110.pdf,OK,,NF-2026-0110,Lisboa Design Studio Lda,598765432,2026-11-12,2026-12-12,850.5,EUR,invoices@lisboadesign.pt,Marketing
+nf-2026-0111.pdf,OK,,NF-2026-0111,Alfa Tecnologia Ltda,11222333000181,2026-11-13,2026-12-13,640.0,BRL,faturamento@alfatec.com.br,Tecnologia
+nf-2026-0112.pdf,OK,,NF-2026-0112,Caminho Certo Logistica SA,33444555000181,2026-11-14,2026-12-14,1234.56,BRL,financeiro@caminhocerto.com.br,Logistica
+nf-2026-0113.pdf,ERRO,Fornecedor nao cadastrado,NF-2026-0113,Servicos Gerais Omega Ltda,99000111000165,2026-11-15,2026-12-15,980.0,BRL,contato@omegaservicos.com.br,
+nf-2026-0114.pdf,ERRO,Valor ausente,NF-2026-0114,Eco Marketing Digital Ltda,55666777000181,2026-11-16,2026-12-16,,,nf@ecomkt.com.br,
